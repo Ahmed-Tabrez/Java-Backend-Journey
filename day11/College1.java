@@ -1,0 +1,16 @@
+/*Q15. Two classes accessing each other's methods
+
+Create two classes: Student and College.
+- In Student, create a method getStudentName() that returns a student's name.
+- In College, create a method displayStudent() that calls the Student class method.
+- Create the required objects in Main.
+- Display the student's name.*/
+
+class College1
+{
+  void displayStudent(Student s1)
+  {
+	System.out.println("Student Name : "+s1.getStudentName());
+  }
+  
+}
